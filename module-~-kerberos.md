@@ -29,7 +29,8 @@ Keberos TGT of current session :
            Ticket  (00 - 12) : [...]
 (NULL session key means allowtgtsessionkey is not set to 1)
 ```
-**Remark:** If session key is filled with 00, then  `allowtgtsessionkey` is not enabled - http://support.microsoft.com/kb/308339 - the session key will not be exported for `TGT` with `kerberos::list /export` unless you set it. `sekurlsa::tickets /export` works without this key because it reads raw memory.
+**Remark:** If session key is filled with 00, then  `allowtgtsessionkey` is not enabled - http://support.microsoft.com/kb/308339 - the session key will not be exported for `TGT` with `kerberos::list /export` unless you set it, it's not a problem with `TGS`.  
+`sekurlsa::tickets /export` works without this key because it reads raw memory.
 
 ## list
 Lists and export Kerberos tickets (`TGT` and `TGS`) of the current session.
