@@ -92,6 +92,35 @@ NT 6 - x64  | NT 6 - x64
 ## process
 ## searchpasswords
 ## msv
+
+```
+Authentication Id : 0 ; 3518063 (00000000:0035ae6f)
+Session           : Unlock from 1
+User Name         : Administrateur
+Domain            : CHOCOLATE
+SID               : S-1-5-21-130452501-2365100805-3685010670-500
+        msv :
+         [00010000] CredentialKeys
+         * RootKey  : 2a099891174e2d700d44368255a53a1a0e360471343c1ad580d57989bba09a14
+         * DPAPI    : 43d7b788389b67ee3bcac1786f01a75f
+
+Authentication Id : 0 ; 3463053 (00000000:0034d78d)
+Session           : Interactive from 2
+User Name         : utilisateur
+Domain            : CHOCOLATE
+SID               : S-1-5-21-130452501-2365100805-3685010670-1107
+        msv :
+         [00010000] CredentialKeys
+         * NTLM     : 8e3a18d453ec2450c321003772d678d5
+         * SHA1     : 90bbad2741ee9c533eb8eb37f8fb4172b8896ffa
+         [00000003] Primary
+         * Username : utilisateur
+         * Domain   : CHOCOLATE
+         * LM       : 00000000000000000000000000000000
+         * NTLM     : 8e3a18d453ec2450c321003772d678d5
+         * SHA1     : 90bbad2741ee9c533eb8eb37f8fb4172b8896ffa
+```
+
 ## wdigest
 ## kerberos
 ## tspkg
