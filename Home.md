@@ -28,7 +28,7 @@
   * http://seclists.org/fulldisclosure/2013/May/226
   * Details here:  http://fr.slideshare.net/gentilkiwi/mimikatz-phdays/29
 
-* `sessiondump` by Steeve Barbeau @ [HSC](http://www.hsc.fr) (https://twitter.com/steevebarbeau / https://github.com/steeve85)
+* `sessiondump` by **Steeve Barbeau** @ [HSC](http://www.hsc.fr) (https://twitter.com/steevebarbeau / https://github.com/steeve85)
   * http://www.hsc.fr/ressources/outils/sessiondump
   * https://github.com/rapid7/metasploit-framework/pull/1750
   * https://github.com/steeve85/metasploit-framework/tree/sessiondump/external/source/meterpreter/source/extensions/sessiondump
