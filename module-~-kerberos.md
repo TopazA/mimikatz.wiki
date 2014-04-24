@@ -1,5 +1,7 @@
 This module can be used without any privilege. It permits to play with official Microsoft Kerberos API - http://msdn.microsoft.com/library/windows/desktop/aa378099.aspx - and to create offline 'Golden tickets', _free, long duration_ `TGT` tickets for any users :smile:
 
+Lots of informations : [fr] http://1drv.ms/OgoG5K
+
 > Commands: [golden](#golden), [ptt](#ptt), [list](#list), [tgt](#tgt), [purge](#purge)
 
 ## golden
