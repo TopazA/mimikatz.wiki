@@ -1,7 +1,18 @@
 This module extracts passwords, keys, pin code, tickets from the memory of `lsass` (`Local Security Authority Subsystem Service`)  
 _the process by default, or a minidump of it!_ (see: [howto ~ get passwords by memory dump](howto-~-get-passwords-by-memory-dump) for minidump or other dumps instructions)
 
-When working with `lsass` process, `mimikatz` needs some rights.
+When working with `lsass` process, `mimikatz` needs some rights, choice:
+* Administrator, to get `debug` privilege via **`privilege::debug`**
+* `SYSTEM`, via post exploitation tools, or via `psexec -s ...`
+
+Without rights to access `lsass` process, all commands will fail with an error like this: `ERROR kuhl_m_sekurlsa_acquireLSA ; Handle on memory (0x00000005)` _(except when working with a minidump)_.
+
+So, do not hesitate to start with:
+```
+mimikatz # privilege::debug
+Privilege '20' OK
+```
+...before others commands :wink:
 
 > Commands: [logonpasswords](#logonpasswords), [pth](#pth), [tickets](#tickets), [dpapi](#dpapi), [minidump](#minidump), [process](#process), [searchpasswords](#searchpasswords), [msv](#msv), [wdigest](#wdigest), [kerberos](#kerberos), [tspkg](#tspkg), [livessp](#livessp), [ssp](#ssp), [credman](#credman)
 
