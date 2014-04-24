@@ -3,7 +3,7 @@ _the process by default, or a minidump of it!_ (see: [howto ~ get passwords by m
 
 When working with `lsass` process, `mimikatz` needs some rights, choice:
 * Administrator, to get `debug` privilege via **`privilege::debug`**
-* `SYSTEM`, via post exploitation tools, or via `psexec -s ...`
+* `SYSTEM`, via post exploitation tools or `psexec -s ...`
 
 Without rights to access `lsass` process, all commands will fail with an error like this: `ERROR kuhl_m_sekurlsa_acquireLSA ; Handle on memory (0x00000005)` _(except when working with a minidump)_.
 
