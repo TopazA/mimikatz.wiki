@@ -50,21 +50,6 @@ SID               : S-1-5-21-2044528444-627255920-3055224092-1000
 ## dpapi
 ## minidump
 
-Dump from   | Works on
------------ | ---------------------------------
-NT 5 - x86  | NT 5 - x86
-NT 5 - x64  | NT 5 - x64
-NT 6 - x86  | NT 6 - x86/x64 _(`mimikatz x86`)_
-NT 6 - x64  | NT 6 - x64
-
-Some errors :
-* `ERROR kuhl_m_sekurlsa_acquireLSA ; Minidump pInfos->MajorVersion (A) != MIMIKATZ_NT_MAJOR_VERSION (B)`  
-  You try to open minidump from a Windows NT of another major version (_NT5_ vs _NT6_).
-* `ERROR kuhl_m_sekurlsa_acquireLSA ; Minidump pInfos->ProcessorArchitecture (A) != PROCESSOR_ARCHITECTURE_xxx (B)`  
-  You try to open minidump from a Windows NT of another architecture (_x86_ vs _x64_).
-* `ERROR kuhl_m_sekurlsa_acquireLSA ; Handle on memory (0x00000002)`  
-  The minidump file is not found (check path).
-
 ```
 mimikatz # sekurlsa::minidump lsass.dmp
 Switch to MINIDUMP : 'lsass.dmp'
@@ -86,6 +71,23 @@ SID               : S-1-5-21-2044528444-627255920-3055224092-1000
          * SHA1     : a299912f3dc7cf0023aef8e4361abfc03e9a8c30
 ...
 ````
+
+**Remark:**
+Dump from   | Works on
+----------- | ---------------------------------
+NT 5 - x86  | NT 5 - x86
+NT 5 - x64  | NT 5 - x64
+NT 6 - x86  | NT 6 - x86/x64 _(`mimikatz x86`)_
+NT 6 - x64  | NT 6 - x64
+
+**Some errors:**
+* `ERROR kuhl_m_sekurlsa_acquireLSA ; Minidump pInfos->MajorVersion (A) != MIMIKATZ_NT_MAJOR_VERSION (B)`  
+  You try to open minidump from a Windows NT of another major version (_NT5_ vs _NT6_).
+* `ERROR kuhl_m_sekurlsa_acquireLSA ; Minidump pInfos->ProcessorArchitecture (A) != PROCESSOR_ARCHITECTURE_xxx (B)`  
+  You try to open minidump from a Windows NT of another architecture (_x86_ vs _x64_).
+* `ERROR kuhl_m_sekurlsa_acquireLSA ; Handle on memory (0x00000002)`  
+  The minidump file is not found (check path).
+
 
 ## process
 ## searchpasswords
