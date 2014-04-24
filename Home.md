@@ -31,6 +31,7 @@
 
 * DLL reflection in PowerShell by **Joseph Bialek** (https://twitter.com/JosephBialek / https://github.com/clymb3r)
   * https://github.com/clymb3r/PowerShell/tree/master/Invoke-Mimikatz
+  * http://clymb3r.wordpress.com/2013/04/09/modifying-mimikatz-to-be-loaded-using-invoke-reflectivedllinjection-ps1
 
 * Volatility plugin by **Francesco Picasso** (https://plus.google.com/+francescopicasso / https://code.google.com/p/hotoloti)
   * http://blog.digital-forensics.it/2014/03/et-voila-le-mimikatz-offline.html
