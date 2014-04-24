@@ -39,6 +39,11 @@ Final Ticket Saved to file !
 * this ticket is not emitted by the real KDC, it's not related to ciphering methods allowed;
 * `NTLM` hash of `krbtgt` account is never changed automatically.
 
+**See also:**
+* [fr] http://blog.gentilkiwi.com/securite/mimikatz/golden-ticket-kerberos
+* [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
+* [en] http://rycon.hu/papers/goldenticket.html
+
 ## ptt
 > Pass-The-Ticket
 
@@ -51,6 +56,11 @@ mimikatz # kerberos::ptt Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi
 Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for current session
 ```
 **Remark:** if used with tickets external to `mimikatz`, tickets must be in Kerberos credential format (`KRB_CRED`) - http://tools.ietf.org/html/rfc4120#section-5.8
+
+**See also:**
+* [fr] http://blog.gentilkiwi.com/securite/mimikatz/pass-the-ticket-kerberos
+* [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
+* [en] http://rycon.hu/papers/goldenticket.html
 
 ## tgt
 Displays informations about the `TGT` of the current session.
@@ -68,6 +78,7 @@ Keberos TGT of current session :
 ```
 **Remark:** If session key is filled with 00, then  `allowtgtsessionkey` is not enabled - http://support.microsoft.com/kb/308339 - the session key will not be exported for `TGT` with `kerberos::list /export` unless you set it, it's not a problem with `TGS`.  
 `sekurlsa::tickets /export` works without this key because it reads raw memory.
+
 
 ## list
 Lists and export Kerberos tickets (`TGT` and `TGS`) of the current session.
