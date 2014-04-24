@@ -1,7 +1,7 @@
 This module extracts passwords, keys, pin code, tickets from the memory of `lsass` (`Local Security Authority Subsystem Service`)  
 _the process by default, or minidump!_ (see: [howto ~ get passwords by memory dump](howto-~-get-passwords-by-memory-dump) for minidump or other dumps instructions)
 
-> Commands: [logonpasswords](#logonpasswords), [tickets](#tickets), [pth](#pth), [credman](#credman), [dpapi](#dpapi), [minidump](#minidump), [process](#process), [searchpasswords](#searchpasswords), [msv](#msv), [wdigest](#wdigest), [kerberos](#kerberos), [tspkg](#tspkg), [livessp](#livessp), [ssp](#ssp), 
+> Commands: [logonpasswords](#logonpasswords), [pth](#pth), [tickets](#tickets), [dpapi](#dpapi), [minidump](#minidump), [process](#process), [searchpasswords](#searchpasswords), [msv](#msv), [wdigest](#wdigest), [kerberos](#kerberos), [tspkg](#tspkg), [livessp](#livessp), [ssp](#ssp), [credman](#credman)
 
 ## logonpasswords
 
@@ -44,9 +44,8 @@ SID               : S-1-5-21-2044528444-627255920-3055224092-1000
          * Password : anotherpassword
 ```
 
-## tickets
 ## pth
-## credman
+## tickets
 ## dpapi
 ## minidump
 
@@ -98,3 +97,4 @@ NT 6 - x64  | NT 6 - x64
 ## tspkg
 ## livessp
 ## ssp
+## credman
