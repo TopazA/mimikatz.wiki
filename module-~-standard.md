@@ -25,8 +25,9 @@ mimikatz # answer
 ```
 
 ## sleep
-Sleeps an amount of milliseconds (1000 ms by default).  
-Argument(s):  
+Sleeps an amount of milliseconds (1000 ms by default).
+
+**Argument:**
 * `number` - _optional_ - the number of milliseconds to sleep (default is 1000)
 ```
 mimikatz # sleep
@@ -36,8 +37,9 @@ mimikatz # sleep 4200
 Sleep : 4200 ms... End !
 ```
 ## log
-Logs all outputs to a file (`mimikatz.log` by default).  
-Argument(s):  
+Logs all outputs to a file (`mimikatz.log` by default).
+
+**Arguments:**
 * `filename` - _optional_ - the file name for the log file
 * `/stop` - _optional_ - stop the file logging
 ```
