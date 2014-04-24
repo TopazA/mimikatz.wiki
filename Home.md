@@ -41,7 +41,7 @@
   * https://github.com/rapid7/meterpreter/pull/79
   * https://github.com/rapid7/metasploit-framework/pull/3121
 
-### Some shameless ressources _inspired_ by my work :disappointed:
+### Some ressources _inspired_ by my work
 * `wce` (cleartext passwords part) by **Hernan Ochoa** @ [Amplia security](http://www.ampliasecurity.com) (https://twitter.com/hernano / https://twitter.com/AmpliaSecurity)
   * http://www.ampliasecurity.com/research/wcefaq.html
   * http://seclists.org/fulldisclosure/2013/May/226
