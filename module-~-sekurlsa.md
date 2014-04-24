@@ -11,6 +11,9 @@ So, do not hesitate to start with:
 ```
 mimikatz # privilege::debug
 Privilege '20' OK
+
+mimikatz # log sekurlsa.log
+Using 'sekurlsa.log' for logfile : OK
 ```
 ...before others commands :wink:
 
