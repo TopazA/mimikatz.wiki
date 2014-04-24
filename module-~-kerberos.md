@@ -102,6 +102,9 @@ mimikatz # kerberos::list /export
    Flags 40a50000    : name_canonicalize ; ok_as_delegate ; pre_authent ; renewable ; forwardable ;
    * Saved to file     : 1-40a50000-Administrateur@cifs~srvcharly.chocolate.local-CHOCOLATE.LOCAL.kirbi
 ```
+**See also:**
+* [fr] http://blog.gentilkiwi.com/securite/mimikatz/pass-the-ticket-kerberos
+
 
 ## purge
 Purges all tickets of the current session.
