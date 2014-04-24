@@ -34,6 +34,7 @@ Keberos TGT of current session :
 
 ## list
 Lists and export Kerberos tickets (`TGT` and `TGS`) of the current session.
+
 **Argument:**
 * `/export` - _optional_ - export all tickets to files
 ```
