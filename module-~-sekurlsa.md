@@ -1,4 +1,4 @@
-This module extracts **passwords**, **keys**, **pin codes**, **tickets **from the memory of `lsass` (`Local Security Authority Subsystem Service`)  
+This module extracts **passwords**, **keys**, **pin codes**, **tickets** from the memory of `lsass` (`Local Security Authority Subsystem Service`)  
 _the process by default, or a minidump of it!_ (see: [howto ~ get passwords by memory dump](howto-~-get-passwords-by-memory-dump) for minidump or other dumps instructions)
 
 When working with `lsass` process, `mimikatz` needs some rights, choice:
