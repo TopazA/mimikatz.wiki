@@ -1,6 +1,24 @@
-## mimikatz
+## History
+
+## Basics
 
 ## Modules
+* [standard](module-~-standard)
+* [privilege](module-~-privilege)
+* [crypto](module-~-crypto)
+* [sekurlsa](module-~-sekurlsa)
+* [kerberos](module-~-kerberos)
+* [lsadump](module-~-lsadump)
+* [vault](module-~-vault)
+* [token](module-~-token)
+* [event](module-~-event)
+* [ts](module-~-ts)
+* [process](module-~-process)
+* [service](module-~-service)
+* [net](module-~-net)
+* [misc](module-~-misc)
+* [library `mimilib`](library-~-mimilib)
+* [driver `mimidrv`](driver-~-mimidrv)
 
 ## About me
 
