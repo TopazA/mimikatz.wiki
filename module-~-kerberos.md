@@ -5,7 +5,7 @@ This module can be used without any privilege. It permits to play with official 
 ## ptt
 > Pass-The-Ticket
 
-Inject a Kerberos ticket in the current session (`TGT` or `TGS`).
+Injects a Kerberos ticket in the current session (`TGT` or `TGS`).
 
 **Argument:**
 * `filename` - the ticket's filename
