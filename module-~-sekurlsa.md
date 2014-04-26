@@ -65,12 +65,14 @@ SID               : S-1-5-21-2044528444-627255920-3055224092-1000
 ## pth
 > Pass-The-Hash
 
-`mimikatz` can perform
+`mimikatz` can perform the well-known operation 'Pass-The-Hash' to run a process under another credentials with `NTLM` hash of the user's password, instead of its real password.
+
+For this, it starts a process with a fake identity, then replaces fake information (`NTLM` hash of the fake password) with real information (`NTLM` hash of the real real password).
 
 **Arguments:**
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
 * `/domain` - the domain name - without domain or in case of local user/admin, use computer or server name, `workgroup` or whatever.
-* `/ntlm` - the `NTLM` hash of the user.
+* `/ntlm` - the `NTLM` hash of the user's password
 * `/run` - _optional_ - the command line to run - default is: `cmd` to have a shell.
 
 ```
@@ -84,6 +86,9 @@ Program : cmd /k dir \\win81.chocolate.local\test\flag.txt
   |  LUID 0 ; 3201168 (00000000:0030d890)
   \_ Data copy @ 00000000004A6300 : OK !
 ```
+**Remarks:**
+* This command does not work with minidumps (nonsense);
+* it requires elevated privileges (`privilege::debug` or `SYSTEM` account), unlike 'Pass-The-Ticket' which uses one official API.
 
 **See also:**
 * Pass-The-Ticket: [kerberos::ptt](module-~-kerberos#ptt)
