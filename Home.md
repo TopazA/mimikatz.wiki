@@ -45,7 +45,7 @@ After launching `mimikatz`:
 
 mimikatz #
 ````
-At the command prompt `mimikatz #`, you can type instructions like `exit`, `cls`, `crypto::certificates`
+... you have the command prompt `mimikatz #`, you can type instructions like `exit`, `cls`, `crypto::certificates`
 
 Instructions can be in the form: `modulename::commandname arguments...`, eg:
  * `kerberos::tgt`
@@ -117,16 +117,16 @@ Instructions from command line are marked with `(commandline)` on the prompt.
 ## About me
 
 ## History
-I started to code `mimikatz` for some reasons:
-* improve my knowledge, especially in C/C++ for Windows ;
-* explain security concepts ;
-* prove to Microsoft that sometimes they must change old habits.
-
 `mimikatz` is now **2.0**, but is born in 2007, it was known by other names:
 * `kdll` ; a simple DLL injector
 * `kdllpipe` ; first version to accomplish Pass-The-Hash, with interaction on a named pipe
 * `katz` ;
 * `mimikatz` !
+
+I started to code it for some reasons:
+* improve my knowledge, especially in C/C++ for Windows ;
+* explain security concepts ;
+* prove to Microsoft that sometimes they must change old habits.
 
 ## External resources
 ### Some amazing alternative versions of `mimikatz`, w00tw00t! :blush:
