@@ -61,6 +61,7 @@ Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for 
 **Remark:** if used with tickets external to `mimikatz`, tickets must be in Kerberos credential format (`KRB_CRED`) - http://tools.ietf.org/html/rfc4120#section-5.8
 
 **See also:**
+* Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa#pth)
 * [fr] http://blog.gentilkiwi.com/securite/mimikatz/pass-the-ticket-kerberos
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
