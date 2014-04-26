@@ -89,6 +89,7 @@ Program : cmd /k dir \\win81.chocolate.local\test\flag.txt
 * Pass-The-Ticket: [kerberos::ptt](module-~-kerberos#ptt)
 * Golden Ticket: [kerberos::golden](module-~-kerberos#golden)
 
+## minidump
 ```
 mimikatz # sekurlsa::minidump lsass.dmp
 Switch to MINIDUMP : 'lsass.dmp'
