@@ -1,6 +1,26 @@
-## History
+`mimikatz` is a tool I've made to learn C and make somes experiments with Windows security.
+
+It's now well known to extract plaintexts passwords, hash, PIN code and kerberos tickets from memory.  
+`mimikatz` can also perform pass-the-hash, pass-the-ticket, build Golden tickets, play with certificates or private keys, vault, ...  
+_maybe make coffee?_
+
+Its symbol is a **kiwi**:
+```
+  .#####.   mimikatz 2.0 alpha (x64) release "Kiwi en C" (Apr 26 2014 00:25:11)
+ .## ^ ##.
+ ## / \ ##  /* * *
+ ## \ / ##   Benjamin DELPY `gentilkiwi` ( benjamin@gentilkiwi.com )
+ '## v ##'   http://blog.gentilkiwi.com/mimikatz             (oe.eo)
+  '#####'                                    with  14 modules * * */
+```
+> sometimes the **animal**, but mostly the **fruit**!
+
+How you can get it?
+* sources (Visual Studion solution) on [GitHub](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
+* binaries are availables on http://blog.gentilkiwi.com/mimikatz ([zip](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.zip) or [7z](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.7z))
 
 ## Basics
+
 
 ## Modules
 * [standard](module-~-standard)
@@ -21,6 +41,18 @@
 * [driver `mimidrv`](driver-~-mimidrv)
 
 ## About me
+
+## History
+I started to code `mimikatz` for some reasons:
+* improve my knowledge, especially in C/C++ for Windows ;
+* explain security concepts ;
+* prove to Microsoft that sometimes they must change old habits.
+
+`mimikatz` is now **2.0**, but is born in 2007, it was known by other names:
+* `kdll` ; a simple DLL injector
+* `kdllpipe` ; first version to accomplish Pass-The-Hash, with interaction on a named pipe
+* `katz` ;
+* `mimikatz` !
 
 ## External resources
 ### Some amazing alternative versions of `mimikatz`, w00tw00t! :blush:
