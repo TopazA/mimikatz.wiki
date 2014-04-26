@@ -42,6 +42,7 @@ Final Ticket Saved to file !
 * `NTLM` hash of `krbtgt` account is never changed automatically.
 
 **See also:**
+* Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa)
 * [fr] http://blog.gentilkiwi.com/securite/mimikatz/golden-ticket-kerberos
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
