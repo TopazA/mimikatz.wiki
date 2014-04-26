@@ -67,7 +67,7 @@ SID               : S-1-5-21-2044528444-627255920-3055224092-1000
 
 `mimikatz` can perform the well-known operation 'Pass-The-Hash' to run a process under another credentials with `NTLM` hash of the user's password, instead of its real password.
 
-For this, it starts a process with a fake identity, then replaces fake information (`NTLM` hash of the fake password) with real information (`NTLM` hash of the real real password).
+For this, it starts a process with a fake identity, then replaces fake information (`NTLM` hash of the fake password) with real information (`NTLM` hash of the real password).
 
 **Arguments:**
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
