@@ -4,7 +4,7 @@ It's now well known to extract plaintexts passwords, hash, PIN code and kerberos
 `mimikatz` can also perform pass-the-hash, pass-the-ticket, build Golden tickets, play with certificates or private keys, vault, ...  
 _maybe make coffee?_
 
-Its symbol is a **kiwi**:
+Its symbol/icon is a **kiwi**, sometimes the **animal**, but mostly the **fruit**!
 ```
   .#####.   mimikatz 2.0 alpha (x64) release "Kiwi en C" (Apr 26 2014 00:25:11)
  .## ^ ##.
@@ -13,14 +13,88 @@ Its symbol is a **kiwi**:
  '## v ##'   http://blog.gentilkiwi.com/mimikatz             (oe.eo)
   '#####'                                    with  14 modules * * */
 ```
-> sometimes the **animal**, but mostly the **fruit**!
-
-How can you get it?
+### How can you get it?
 * sources (Visual Studion solution) on [GitHub](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
 * binaries are availables on http://blog.gentilkiwi.com/mimikatz ([zip](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.zip) or [7z](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.7z))
 
-## Basics
+### How can you **check** it?
+Despite some antivirus results, `mimikatz` is not dangerous (not a virus, malware, or other things). You can inspect the code :wink:  
+I sign `mimikatz` binaries with my personnal code-signing certificate, its sha1 digest is `AB9E92B943ED47D915BC26939E24A58303ACAA7E`:
+```
+C:\Users\gentilkiwi>powershell -command get-authenticodesignature c:\security\mimikatz\Win32\mimikatz.exe
+[...]
+SignerCertificate                         Status                                                Path
+-----------------                         ------                                                ----
+AB9E92B943ED47D915BC26939E24A58303ACAA7E  Valid                                                 mimikatz.exe
+```
 
+## Basics
+`mimikatz` come in two flavors: `x64` or `Win32`, depending on your windows version (32 or 64 bits).  
+`Win32` flavor cannot access 64 bits process memory (like `lsass`), but can open 32 bits minidump under Windows 64 bits.  
+Some operations need administrator privileges, or `SYSTEM` token, _so be aware of `UAC` from Vista version_.
+
+After launching `mimikatz`:
+```
+  .#####.   mimikatz 2.0 alpha (x64) release "Kiwi en C" (Apr 26 2014 00:25:11)
+ .## ^ ##.
+ ## / \ ##  /* * *
+ ## \ / ##   Benjamin DELPY `gentilkiwi` ( benjamin@gentilkiwi.com )
+ '## v ##'   http://blog.gentilkiwi.com/mimikatz             (oe.eo)
+  '#####'                                    with  14 modules * * */
+
+
+mimikatz #
+````
+At the command prompt `mimikatz #`, you can type instructions like `exit`, `cls`, `crypto::certificates`
+
+Instructions can be in the form: `modulename::commandname arguments...`, eg:
+ * `kerberos::tgt`
+ * `crypto::certificates /systemstore:local_machine /store:my /export`
+ * `cls`
+
+see [Module](#modules) section below for others.  
+_commands from `standard` module can be type without `modulename`; `cls` is the same as `standard::cls` (see [standard](module-~-standard))_
+
+You can quit `mimikatz` with `exit` command.  
+For remote execution, see [howto ~ remote execution](howto-~-remote-execution)
+
+### Command line
+You can pass instructions on `mimikatz` command line, those with arguments/spaces must be quoted.
+
+```
+C:\security\mimikatz\x64>mimikatz log version "crypto::certificates /systemstore:local_machine" exit
+
+  .#####.   mimikatz 2.0 alpha (x64) release "Kiwi en C" (Apr 26 2014 00:25:11)
+ .## ^ ##.
+ ## / \ ##  /* * *
+ ## \ / ##   Benjamin DELPY `gentilkiwi` ( benjamin@gentilkiwi.com )
+ '## v ##'   http://blog.gentilkiwi.com/mimikatz             (oe.eo)
+  '#####'                                    with  14 modules * * */
+
+
+mimikatz(commandline) # log
+Using 'mimikatz.log' for logfile : OK
+
+mimikatz(commandline) # version
+
+mimikatz 2.0 alpha (arch x64)
+NT     -  Windows NT 6.1 build 7601 (arch x64)
+
+mimikatz(commandline) # crypto::certificates /systemstore:local_machine
+ * System Store  : 'local_machine' (0x00020000)
+ * Store         : 'My'
+
+ 0. example.nirvana.local
+        Key Container  : example.nirvana.local
+        Provider       : Microsoft Software Key Storage Provider
+        Type           : CNG Key (0xffffffff)
+        Exportable key : NO
+        Key size       : 2048
+
+mimikatz(commandline) # exit
+Bye!
+```
+Instructions from command line are marked with `(commandline)` on the prompt.
 
 ## Modules
 * [standard](module-~-standard)
