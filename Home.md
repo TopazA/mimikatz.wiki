@@ -15,7 +15,7 @@ Its symbol is a **kiwi**:
 ```
 > sometimes the **animal**, but mostly the **fruit**!
 
-How you can get it?
+How can you get it?
 * sources (Visual Studion solution) on [GitHub](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
 * binaries are availables on http://blog.gentilkiwi.com/mimikatz ([zip](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.zip) or [7z](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.7z))
 
