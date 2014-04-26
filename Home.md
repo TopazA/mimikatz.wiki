@@ -14,8 +14,8 @@ Its symbol/icon is a **kiwi**, sometimes the **animal**, but mostly the **fruit*
   '#####'                                    with  14 modules * * */
 ```
 ### How can you get it?
-* sources (Visual Studio solution) on [GitHub](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
-* binaries are availables on [GitHub](../releases)
+* sources (Visual Studio solution) on [GitHub/mimikatz](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
+* binaries are availables on [GitHub/mimikatz/releases](../releases)
 
 ### How can you **check** it?
 Despite some antivirus results, `mimikatz` is not dangerous (not a virus, malware, or other things). You can inspect the code :wink:  
