@@ -15,7 +15,7 @@ Its symbol/icon is a **kiwi**, sometimes the **animal**, but mostly the **fruit*
 ```
 ### How can you get it?
 * sources (Visual Studion solution) on [GitHub](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
-* binaries are availables on http://blog.gentilkiwi.com/mimikatz ([zip](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.zip) or [7z](http://blog.gentilkiwi.com/downloads/mimikatz_trunk.7z))
+* binaries are availables on http://blog.gentilkiwi.com/mimikatz
 
 ### How can you **check** it?
 Despite some antivirus results, `mimikatz` is not dangerous (not a virus, malware, or other things). You can inspect the code :wink:  
