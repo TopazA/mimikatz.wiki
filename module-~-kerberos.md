@@ -32,7 +32,7 @@ This command create a long duration Kerberos ticket, a `TGT` for 10 years, for a
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
 * `/domain` - the fully qualified domain name (eg: `chocolate.local`).
 * `/sid` - the SID of the **domain** (eg: `S-1-5-21-130452501-2365100805-3685010670`).
-* `/krbtgt` - the `NTLM` hash of the `krbtgt` account (from `NTDS.DIT` or [`lsadump::samrpc](module-~-lsadump#samrpc) /patch`).
+* `/krbtgt` - the `NTLM` hash of the `krbtgt` account (from `NTDS.DIT` or [`lsadump::samrpc /patch`](module-~-lsadump#samrpc)).
 * `/id` - _optional_ - the id of the user - default is: `500` for the well-known Administrator.
 * `/groups` - _optional_ - id of groups the user belongs (first is primary group, comma separator) - default is: `513,512,520,518,519` for the well-known Administrator's groups.
 * `/ticket` - _optional_ - filename for output the ticket - default is: `ticket.kirbi`.
@@ -61,7 +61,7 @@ Final Ticket Saved to file !
 * `NTLM` hash of `krbtgt` account is never changed automatically.
 
 **See also:**
-* Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa#pth)
+* Pass-The-Hash: [`sekurlsa::pth`](module-~-sekurlsa#pth)
 * [fr] http://blog.gentilkiwi.com/securite/mimikatz/golden-ticket-kerberos
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
