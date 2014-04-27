@@ -29,7 +29,7 @@ AB9E92B943ED47D915BC26939E24A58303ACAA7E  Valid                                 
 ```
 
 ## Basics
-`mimikatz` come in two flavors: `x64` or `Win32`, depending on your windows version (32 or 64 bits).  
+`mimikatz` comes in two flavors: `x64` or `Win32`, depending on your windows version (32 or 64 bits).  
 `Win32` flavor cannot access 64 bits process memory (like `lsass`), but can open 32 bits minidump under Windows 64 bits.  
 Some operations need administrator privileges, or `SYSTEM` token, _so be aware of `UAC` from Vista version_.
 
@@ -115,6 +115,7 @@ Instructions from command line are marked with `(commandline)` on the prompt.
 * [driver `mimidrv`](driver-~-mimidrv)
 
 ## About me
+I'm a kiwi.
 
 ## History
 `mimikatz` is now **2.0**, but is born in 2007, it was known by other names:
