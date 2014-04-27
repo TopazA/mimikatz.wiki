@@ -1,5 +1,5 @@
 ## providers
-
+This command list all providers: CryptoAPI, then CNG if available (NT 6).
 ```
 mimikatz # crypto::providers
 
@@ -26,6 +26,39 @@ CNG providers :
 ```
 
 ## stores
+
+**Argument:**
+* `/systemstore` - _optional_ - the system store that must be used to list stores (default: `CERT_SYSTEM_STORE_CURRENT_USER`)  
+  It can be one of:
+  * `CERT_SYSTEM_STORE_CURRENT_USER` or `CURRENT_USER`
+  * `CERT_SYSTEM_STORE_CURRENT_USER_GROUP_POLICY` or `USER_GROUP_POLICY`
+  * `CERT_SYSTEM_STORE_LOCAL_MACHINE` or `LOCAL_MACHINE`
+  * `CERT_SYSTEM_STORE_LOCAL_MACHINE_GROUP_POLICY` or `LOCAL_MACHINE_GROUP_POLICY`
+  * `CERT_SYSTEM_STORE_LOCAL_MACHINE_ENTERPRISE` or `LOCAL_MACHINE_ENTERPRISE`
+  * `CERT_SYSTEM_STORE_CURRENT_SERVICE` or `CURRENT_SERVICE`
+  * `CERT_SYSTEM_STORE_USERS` or `USERS`
+  * `CERT_SYSTEM_STORE_SERVICES` or `SERVICES`
+
+```
+mimikatz # crypto::stores /systemstore:local_machine
+Asking for System Store 'local_machine' (0x00020000)
+ 0. My
+ 1. Root
+ 2. Trust
+ 3. CA
+ 4. TrustedPublisher
+ 5. Disallowed
+ 6. AuthRoot
+ 7. TrustedPeople
+ 8. ADDRESSBOOK
+ 9. ipcu
+10. Remote Desktop
+11. REQUEST
+12. SmartCardRoot
+13. TrustedDevices
+14. Windows Live ID Token Issuer
+```
+
 ## certificates
 ## keys
 ## capi
