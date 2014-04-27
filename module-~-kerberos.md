@@ -2,7 +2,26 @@ This module can be used without any privilege. It permits to play with official 
 
 Lots of informations : [fr] http://1drv.ms/1fuEU28
 
-> Commands: [golden](#golden), [ptt](#ptt), [list](#list), [tgt](#tgt), [purge](#purge)
+> Commands: ptt](#ptt), [golden](#golden), [[list](#list), [tgt](#tgt), [purge](#purge)
+
+## ptt
+> Pass-The-Ticket
+
+Injects a Kerberos ticket in the current session (`TGT` or `TGS`).
+
+**Argument:**
+* `filename` - the ticket's filename
+```
+mimikatz # kerberos::ptt Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi
+Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for current session
+```
+**Remark:** if used with tickets external to `mimikatz`, tickets must be in Kerberos credential format (`KRB_CRED`) - http://tools.ietf.org/html/rfc4120#section-5.8
+
+**See also:**
+* Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa#pth)
+* [fr] http://blog.gentilkiwi.com/securite/mimikatz/pass-the-ticket-kerberos
+* [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
+* [en] http://rycon.hu/papers/goldenticket.html
 
 ## golden
 > Willy Wonka's choice
@@ -44,25 +63,6 @@ Final Ticket Saved to file !
 **See also:**
 * Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa#pth)
 * [fr] http://blog.gentilkiwi.com/securite/mimikatz/golden-ticket-kerberos
-* [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
-* [en] http://rycon.hu/papers/goldenticket.html
-
-## ptt
-> Pass-The-Ticket
-
-Injects a Kerberos ticket in the current session (`TGT` or `TGS`).
-
-**Argument:**
-* `filename` - the ticket's filename
-```
-mimikatz # kerberos::ptt Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi
-Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for current session
-```
-**Remark:** if used with tickets external to `mimikatz`, tickets must be in Kerberos credential format (`KRB_CRED`) - http://tools.ietf.org/html/rfc4120#section-5.8
-
-**See also:**
-* Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa#pth)
-* [fr] http://blog.gentilkiwi.com/securite/mimikatz/pass-the-ticket-kerberos
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
 
