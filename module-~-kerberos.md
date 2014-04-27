@@ -18,7 +18,7 @@ Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for 
 **Remark:** if used with tickets external to `mimikatz`, tickets must be in Kerberos credential format (`KRB_CRED`) - http://tools.ietf.org/html/rfc4120#section-5.8
 
 **See also:**
-* Pass-The-Hash: [sekurlsa::pth](module-~-sekurlsa#pth)
+* Pass-The-Hash: [`sekurlsa::pth`](module-~-sekurlsa#pth)
 * [fr] http://blog.gentilkiwi.com/securite/mimikatz/pass-the-ticket-kerberos
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
@@ -32,7 +32,7 @@ This command create a long duration Kerberos ticket, a `TGT` for 10 years, for a
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
 * `/domain` - the fully qualified domain name (eg: `chocolate.local`).
 * `/sid` - the SID of the **domain** (eg: `S-1-5-21-130452501-2365100805-3685010670`).
-* `/krbtgt` - the `NTLM` hash of the `krbtgt` account (from `NTDS.DIT` or `lsadump::samrpc /patch`).
+* `/krbtgt` - the `NTLM` hash of the `krbtgt` account (from `NTDS.DIT` or [`lsadump::samrpc](module-~-lsadump#samrpc) /patch`).
 * `/id` - _optional_ - the id of the user - default is: `500` for the well-known Administrator.
 * `/groups` - _optional_ - id of groups the user belongs (first is primary group, comma separator) - default is: `513,512,520,518,519` for the well-known Administrator's groups.
 * `/ticket` - _optional_ - filename for output the ticket - default is: `ticket.kirbi`.
@@ -80,8 +80,8 @@ Keberos TGT of current session :
            Ticket  (00 - 12) : [...]
 (NULL session key means allowtgtsessionkey is not set to 1)
 ```
-**Remark:** If session key is filled with 00, then  `allowtgtsessionkey` is not enabled - http://support.microsoft.com/kb/308339 - the session key will not be exported for `TGT` with `kerberos::list /export` unless you set it, it's not a problem with `TGS`.  
-`sekurlsa::tickets /export` works without this key because it reads raw memory.
+**Remark:** If session key is filled with 00, then  `allowtgtsessionkey` is not enabled - http://support.microsoft.com/kb/308339 - the session key will not be exported for `TGT` with [`kerberos::list /export`](#list) unless you set it, it's not a problem with `TGS`.  
+[`sekurlsa::tickets /export`](module-~-sekurlsa#tickets) works without this key because it reads raw memory.
 
 
 ## list
