@@ -60,6 +60,15 @@ Asking for System Store 'local_machine' (0x00020000)
 ```
 
 ## certificates
+This command lists certificates and properties of keys. It can export certificates too.
+
+**Argument:**
+* `/systemstore` - _optional_ - the system store that must be used (default: `CERT_SYSTEM_STORE_CURRENT_USER`)
+* `/store` - _optional_ - the store that must be used to list/export certificates (default: `My`) - full list with `crypto::stores`
+* `/export` - _optional_ - export all certificates to files (public parts `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
+
+
+
 ## keys
 ## capi
 ```
