@@ -53,7 +53,7 @@ Instructions can be in the form: `modulename::commandname arguments...`, eg:
  * `cls`
 
 see [Module](#modules) section below for others.  
-_commands from `standard` module can be typed without `modulename`; `cls` is the same as `standard::cls` (see [standard](module-~-standard))_
+_commands from `standard` module can be typed without `modulename`; `cls` is the same as `standard::cls` (see [module ~ standard](module-~-standard))_
 
 You can quit `mimikatz` with `exit` command.  
 For remote execution, see [howto ~ remote execution](howto-~-remote-execution)
