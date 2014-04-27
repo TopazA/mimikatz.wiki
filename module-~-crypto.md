@@ -62,4 +62,16 @@ Asking for System Store 'local_machine' (0x00020000)
 ## certificates
 ## keys
 ## capi
+```
+mimikatz # crypto::capi
+Local CryptoAPI patched
+```
+
 ## cng
+```
+mimikatz # privilege::debug
+Privilege '20' OK
+
+mimikatz # crypto::cng
+"KeyIso" service patched
+```
