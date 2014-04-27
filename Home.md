@@ -1,7 +1,7 @@
 `mimikatz` is a tool I've made to learn C and make somes experiments with Windows security.
 
 It's now well known to extract plaintexts passwords, hash, PIN code and kerberos tickets from memory.  
-`mimikatz` can also perform pass-the-hash, pass-the-ticket, build Golden tickets, play with certificates or private keys, vault, ...  
+`mimikatz` can also perform [pass-the-hash](module-~-sekurlsa#pth), [pass-the-ticket](module-~-kerberos#ptt), build [Golden tickets](module-~-kerberos#golden), play with certificates or private keys, vault, ...  
 _maybe make coffee?_
 
 Its symbol/icon is a **kiwi**, sometimes the **animal**, but mostly the **fruit**!
