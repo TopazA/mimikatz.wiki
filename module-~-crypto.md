@@ -68,6 +68,9 @@ This command lists certificates and properties of theirs keys. It can export cer
 * `/export` - _optional_ - export all certificates to files (public parts in `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
 
 ```
+mimikatz # crypto::capi
+Local CryptoAPI patched
+
 mimikatz # privilege::debug
 Privilege '20' OK
 
