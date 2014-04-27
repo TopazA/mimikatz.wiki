@@ -64,7 +64,7 @@ This command lists certificates and properties of theirs keys. It can export cer
 
 **Argument:**
 * `/systemstore` - _optional_ - the system store that must be used (default: `CERT_SYSTEM_STORE_CURRENT_USER`)
-* `/store` - _optional_ - the store that must be used to list/export certificates (default: `My`) - full list with `crypto::stores`
+* `/store` - _optional_ - the store that must be used to list/export certificates (default: `My`) - full list with [`crypto::stores`](#stores)
 * `/export` - _optional_ - export all certificates to files (public parts in `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
 
 ```
@@ -84,8 +84,9 @@ mimikatz # crypto::certificates /systemstore:local_machine /store:my /export
 
 **Remarks:**
 * See [`crypto::stores`](#stores) for valid `systemstore` list, and its output for `store` list.
-* Non exportable keys (with `KO - ERROR kuhl_m_crypto_exportCert ; Export / CreateFile (0x8009000b)`) can often be exported with `crypto::capi` and/or `crypto::cng`
-* Despite the patch, you must have correct ACL on filesystem to access private keys (UAC... :wink:)
+* Non exportable keys (with `KO - ERROR kuhl_m_crypto_exportCert ; Export / CreateFile (0x8009000b)`) can often be exported with [`crypto::capi`](#capi) and/or [`crypto::cng`](#cng)
+* Despite [`crypto::capi`](#capi) or [`crypto::cng`](#cng) patch, you must have correct ACL on filesystem to access private keys (UAC... :wink:)
+* Some **smartcard** crypto providers can report a successfull private export (it's not, of course :wink:)
 
 ## keys
 ## capi
