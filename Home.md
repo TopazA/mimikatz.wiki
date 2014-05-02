@@ -145,8 +145,8 @@ I started to code it for some reasons:
   http://blog.digital-forensics.it/2014/03/mimikatz-offline-addendum_28.html
 
 * Meterpreter extension for `mimikatz 2.0` by **[Oliver Reeves](https://twitter.com/TheColonial)**  
-  https://github.com/rapid7/meterpreter/pull/79  
-  https://github.com/rapid7/metasploit-framework/pull/3121
+  https://github.com/rapid7/meterpreter/tree/master/source/extensions/kiwi  
+  https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/kiwi
 
 ### Some ressources _inspired_ by my work
 * `wce` (cleartext passwords part) by **[Hernan Ochoa](https://twitter.com/hernano)** @ [Amplia security](http://www.ampliasecurity.com)  
