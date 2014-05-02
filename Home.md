@@ -140,11 +140,11 @@ I started to code it for some reasons:
   https://github.com/clymb3r/PowerShell/tree/master/Invoke-Mimikatz  
   http://clymb3r.wordpress.com/2013/04/09/modifying-mimikatz-to-be-loaded-using-invoke-reflectivedllinjection-ps1
 
-* Volatility plugin by **Francesco Picasso** (https://plus.google.com/+francescopicasso / https://code.google.com/p/hotoloti)  
+* Volatility plugin by **[Francesco Picasso](https://plus.google.com/+francescopicasso)  
   http://blog.digital-forensics.it/2014/03/et-voila-le-mimikatz-offline.html  
   http://blog.digital-forensics.it/2014/03/mimikatz-offline-addendum_28.html
 
-* Meterpreter extension for `mimikatz 2.0` by **[Oliver Reeves](https://twitter.com/TheColonial)**
+* Meterpreter extension for `mimikatz 2.0` by **[Oliver Reeves](https://twitter.com/TheColonial)**  
   https://github.com/rapid7/meterpreter/pull/79  
   https://github.com/rapid7/metasploit-framework/pull/3121
 
