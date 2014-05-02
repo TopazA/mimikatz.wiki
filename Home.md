@@ -1,6 +1,6 @@
 `mimikatz` is a tool I've made to learn C and make somes experiments with Windows security.
 
-It's now well known to extract plaintexts passwords, hash, PIN code and kerberos tickets from memory.  
+It's now well known to [extract plaintexts passwords, hash, PIN code and kerberos tickets](module-~-sekurlsa) from memory.  
 `mimikatz` can also perform [pass-the-hash](module-~-sekurlsa#pth), [pass-the-ticket](module-~-kerberos#ptt), build [Golden tickets](module-~-kerberos#golden), play with certificates or private keys, vault, ...  
 _maybe make coffee?_
 
@@ -136,8 +136,7 @@ I started to code it for some reasons:
   [Meterpreter](https://github.com/rapid7/meterpreter/tree/master/source/extensions/mimikatz) & [Metasploit](https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/mimikatz)
 
 * DLL reflection in PowerShell by **[Joseph Bialek](https://twitter.com/JosephBialek)**  
-  https://github.com/clymb3r/PowerShell/tree/master/Invoke-Mimikatz  
-  http://clymb3r.wordpress.com/2013/04/09/modifying-mimikatz-to-be-loaded-using-invoke-reflectivedllinjection-ps1
+  [Script](https://github.com/clymb3r/PowerShell/tree/master/Invoke-Mimikatz) & [Information](http://clymb3r.wordpress.com/2013/04/09/modifying-mimikatz-to-be-loaded-using-invoke-reflectivedllinjection-ps1)
 
 * Volatility plugin by **[Francesco Picasso](https://plus.google.com/+francescopicasso)**  
   [Plugin](http://blog.digital-forensics.it/2014/03/et-voila-le-mimikatz-offline.html) & [Information](http://blog.digital-forensics.it/2014/03/mimikatz-offline-addendum_28.html)
