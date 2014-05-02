@@ -145,9 +145,8 @@ I started to code it for some reasons:
 
 ### Some ressources _inspired_ by my work
 * `wce` (cleartext passwords part) by **[Hernan Ochoa](https://twitter.com/hernano)** @ [Amplia security](http://www.ampliasecurity.com)  
-  http://www.ampliasecurity.com/research/wcefaq.html  
-  http://seclists.org/fulldisclosure/2013/May/226  
-  **Details here:**  http://fr.slideshare.net/gentilkiwi/mimikatz-phdays/29
+  [WCE faq](http://www.ampliasecurity.com/research/wcefaq.html) & [Seclists](http://seclists.org/fulldisclosure/2013/May/226)  
+  **Details here:**  [Slides PHDays 2012 #29](http://fr.slideshare.net/gentilkiwi/mimikatz-phdays/29)
 
 * `sessiondump` by **[Steeve Barbeau](https://twitter.com/steevebarbeau)** @ [HSC](http://www.hsc.fr)  
   [HSC advertising](http://www.hsc.fr/ressources/outils/sessiondump) & [Source](https://github.com/steeve85/metasploit-framework/tree/sessiondump/external/source/meterpreter/source/extensions/sessiondump) & [Pull request](https://github.com/rapid7/metasploit-framework/pull/1750)   
