@@ -144,7 +144,7 @@ I started to code it for some reasons:
   http://blog.digital-forensics.it/2014/03/et-voila-le-mimikatz-offline.html  
   http://blog.digital-forensics.it/2014/03/mimikatz-offline-addendum_28.html
 
-* Meterpreter extension for `mimikatz 2.0` _in progress_ by **Oliver Reeves** (https://twitter.com/TheColonial / https://github.com/OJ)  
+* Meterpreter extension for `mimikatz 2.0` by **[Oliver Reeves](https://twitter.com/TheColonial)**
   https://github.com/rapid7/meterpreter/pull/79  
   https://github.com/rapid7/metasploit-framework/pull/3121
 
