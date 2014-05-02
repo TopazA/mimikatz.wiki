@@ -15,7 +15,7 @@ Its symbol/icon is a **kiwi**, sometimes the **animal**, but mostly the **fruit*
 ```
 ### How can you get it?
 * sources (Visual Studio solution) on [GitHub/mimikatz](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
-* binaries are availables on [GitHub/mimikatz/releases](../releases)
+* binaries are availables on [GitHub/mimikatz/releases](../releases/latest)
 
 ### How can you **check** it?
 Despite some antivirus results, `mimikatz` is not dangerous (not a virus, malware, or other things). You can inspect the code :wink:  
@@ -133,8 +133,7 @@ I started to code it for some reasons:
 ### Some amazing alternative versions of `mimikatz`, w00tw00t! :blush:
 
 * Meterpreter extension for `mimikatz 1.0` by **[Ben Campbell](https://twitter.com/Meatballs__)**   
-  https://github.com/rapid7/meterpreter/tree/master/source/extensions/mimikatz  
-  https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/mimikatz
+  [Meterpreter](https://github.com/rapid7/meterpreter/tree/master/source/extensions/mimikatz) & [Metasploit](https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/mimikatz)
 
 * DLL reflection in PowerShell by **[Joseph Bialek](https://twitter.com/JosephBialek)**  
   https://github.com/clymb3r/PowerShell/tree/master/Invoke-Mimikatz  
