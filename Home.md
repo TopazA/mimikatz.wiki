@@ -130,7 +130,7 @@ I started to code it for some reasons:
 * prove to Microsoft that sometimes they must change old habits.
 
 ## External resources
-### Some amazing alternative versions of `mimikatz`, w00tw00t! :blush:
+### Some amazing alternative versions of `mimikatz`, w00tw00t!
 
 * Meterpreter extension for `mimikatz 1.0` by **[Ben Campbell](https://twitter.com/Meatballs__)**   
   [Meterpreter](https://github.com/rapid7/meterpreter/tree/master/source/extensions/mimikatz) & [Metasploit](https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/mimikatz)
@@ -140,12 +140,10 @@ I started to code it for some reasons:
   http://clymb3r.wordpress.com/2013/04/09/modifying-mimikatz-to-be-loaded-using-invoke-reflectivedllinjection-ps1
 
 * Volatility plugin by **[Francesco Picasso](https://plus.google.com/+francescopicasso)**  
-  http://blog.digital-forensics.it/2014/03/et-voila-le-mimikatz-offline.html  
-  http://blog.digital-forensics.it/2014/03/mimikatz-offline-addendum_28.html
+  [Plugin](http://blog.digital-forensics.it/2014/03/et-voila-le-mimikatz-offline.html) & [Information](http://blog.digital-forensics.it/2014/03/mimikatz-offline-addendum_28.html)
 
 * Meterpreter extension for `mimikatz 2.0` by **[Oliver Reeves](https://twitter.com/TheColonial)**  
-  https://github.com/rapid7/meterpreter/tree/master/source/extensions/kiwi  
-  https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/kiwi
+  [Meterpreter](https://github.com/rapid7/meterpreter/tree/master/source/extensions/kiwi) & [Metasploit](https://github.com/rapid7/metasploit-framework/tree/master/lib/rex/post/meterpreter/extensions/kiwi)
 
 ### Some ressources _inspired_ by my work
 * `wce` (cleartext passwords part) by **[Hernan Ochoa](https://twitter.com/hernano)** @ [Amplia security](http://www.ampliasecurity.com)  
