@@ -96,7 +96,7 @@ Program : cmd /k dir \\win81.chocolate.local\test\flag.txt
 * Golden Ticket: [kerberos::golden](module-~-kerberos#golden)
 
 ## tickets
-This command lists, and can export in files, `Kerberos` tickets.
+This command lists, and can export in files, `Kerberos` tickets. Unlike [kerberos::list](module-~-kerberos#list), `sekurlsa` uses memory reading, and is not subject to key export restrictions, and can access others sessions (users) tickets.
 
 **Argument:**
 * `/export` - _optional_ - tickets are exported in `.kirbi` files. They start with user's `LUID` and group number (`0` = `TGS`, `1` = `client ticket`(?) and `2` = `TGT`)
