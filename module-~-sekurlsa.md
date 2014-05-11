@@ -113,6 +113,7 @@ SID               : S-1-5-21-130452501-2365100805-3685010670-500
 	 * Username : Administrateur
 	 * Domain   : CHOCOLATE.LOCAL
 	 * Password : (null)
+
 	Group 0 - Ticket Granting Service
 	 [00000000]
 	   Start/End/MaxRenew: 11/05/2014 16:47:59 ; 12/05/2014 02:47:58 ; 18/05/2014 16:47:58
@@ -124,7 +125,6 @@ SID               : S-1-5-21-130452501-2365100805-3685010670-500
 	     d0195b657e63cdec73f32bf44d36bb12a62c928de6db9964b5a87c55721f8d04
 	   Ticket            : 0x00000012 - aes256_hmac       ; kvno = 5	[...]
 	   * Saved to file [0;84173]-0-0-40a50000-Administrateur@ldap-srvcharly.chocolate.local.kirbi !
-
 	 [00000001]
 	   Start/End/MaxRenew: 11/05/2014 16:47:59 ; 12/05/2014 02:47:58 ; 18/05/2014 16:47:58
 	   Service Name (02) : LDAP ; srvcharly.chocolate.local ; chocolate.local ; @ CHOCOLATE.LOCAL
@@ -135,7 +135,6 @@ SID               : S-1-5-21-130452501-2365100805-3685010670-500
 	     60cedabb5c3e2874131e9770c2d858fdec0342acf8c8787771d7c4475ace0392
 	   Ticket            : 0x00000012 - aes256_hmac       ; kvno = 5	[...]
 	   * Saved to file [0;84173]-0-1-40a50000-Administrateur@LDAP-srvcharly.chocolate.local.kirbi !
-
 
 	Group 1 - Client Ticket ?
 
