@@ -97,7 +97,7 @@ Program : cmd /k dir \\win81.chocolate.local\test\flag.txt
 
 ## tickets
 List and export Kerberos tickets of all sessions.  
-Unlike [kerberos::list](module-~-kerberos#list), `sekurlsa` uses memory reading, and is not subject to key export restrictions, and can access others sessions (users) tickets.
+Unlike [kerberos::list](module-~-kerberos#list), `sekurlsa` uses memory reading and is not subject to key export restrictions. `sekurlsa` can access tickets of others sessions (users).
 
 **Argument:**
 * `/export` - _optional_ - tickets are exported in `.kirbi` files. They start with user's `LUID` and group number (`0` = `TGS`, `1` = `client ticket`(?) and `2` = `TGT`)
