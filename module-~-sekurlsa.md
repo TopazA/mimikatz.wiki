@@ -90,8 +90,9 @@ Program : cmd /k dir \\win81.chocolate.local\test\flag.txt
   \_ Data copy Kerberos @ 00000000002D1F78 (7 hash) : 18->23 17->23 23 -133 -128 24 -135 OK!
 ```
 **Remarks:**
-* This command does not work with minidumps (nonsense);
-* it requires elevated privileges (`privilege::debug` or `SYSTEM` account), unlike 'Pass-The-Ticket' which uses one official API.
+* this command does not work with minidumps (nonsense);
+* it requires elevated privileges (`privilege::debug` or `SYSTEM` account), unlike 'Pass-The-Ticket' which uses one official API ;
+* this new version of 'Pass-The-Hash' replaces `RC4 keys` of Kerberos by the `ntlm` hash (and/or replaces `AES` keys) - it permits to the Kerberos provider to ask `TGT` tickets!
 
 **See also:**
 * Pass-The-Ticket: [kerberos::ptt](module-~-kerberos#ptt)
