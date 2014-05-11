@@ -72,9 +72,9 @@ For this, it starts a process with a fake identity, then replaces fake informati
 **Arguments:**
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
 * `/domain` - the fully qualified domain name - without domain or in case of local user/admin, use computer or server name, `workgroup` or whatever.
-* `/ntlm` - _**mandatory**, except on 8.1/2012r2_ the `NTLM` hash of the user's password
-* `/aes128` - _optional and **only for 8.1/2012r2**_ - the AES128 key derived from the user's password and the realm of the domain (fixed salt).
-* `/aes256` - _optional and **only for 8.1/2012r2**_ - the AES256 key derived from the user's password and the realm of the domain (fixed salt).
+* `/ntlm` - the `NTLM` hash of the user's password - _optional on 8.1/2012r2_.
+* `/aes128` - _only for 8.1/2012r2_ - _optional_ - the AES128 key derived from the user's password and the realm of the domain (fixed salt).
+* `/aes256` - _only for 8.1/2012r2_ - _optional_ - the AES256 key derived from the user's password and the realm of the domain (fixed salt).
 * `/run` - _optional_ - the command line to run - default is: `cmd` to have a shell.
 
 ```
