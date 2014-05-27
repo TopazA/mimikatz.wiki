@@ -1,4 +1,4 @@
-> Commands: [sam](#sam), [secrets](#secrets), [cache](#cache), [samrpc](#samrpc)
+> Commands: [sam](#sam), [secrets](#secrets), [cache](#cache), [lsa](#lsa)
 
 ## sam
 
@@ -6,4 +6,4 @@
 
 ## cache
 
-## samrpc
+## lsa
