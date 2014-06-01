@@ -72,9 +72,9 @@ For this, it starts a process with a fake identity, then replaces fake informati
 **Arguments:**
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
 * `/domain` - the fully qualified domain name - without domain or in case of local user/admin, use computer or server name, `workgroup` or whatever.
-* `/ntlm` - the `NTLM` hash of the user's password - _optional on 8.1/2012r2_.
-* `/aes128` - _only for 8.1/2012r2_ - _optional_ - the AES128 key derived from the user's password and the realm of the domain (fixed salt).
-* `/aes256` - _only for 8.1/2012r2_ - _optional_ - the AES256 key derived from the user's password and the realm of the domain (fixed salt).
+* `/ntlm` - _optional_ - the `NTLM` hash of the user's password.
+* `/aes128` - _optional_ - the AES128 key derived from the user's password and the realm of the domain.
+* `/aes256` - _optional_ - the AES256 key derived from the user's password and the realm of the domain.
 * `/run` - _optional_ - the command line to run - default is: `cmd` to have a shell.
 
 ```
@@ -97,14 +97,16 @@ NTLM    : cc36cf7a8514893efccd332446158b1a
    \_ rc4_hmac_old_exp  OK
    \_ *Password replace -> null
 ```
-Also valid on Windows 8.1/2012r2:
+Also valid on Windows recent versions:
 * `sekurlsa::pth /user:Administrateur /domain:chocolate.local /aes256:b7268361386090314acce8d9367e55f55865e7ef8e670fbe4262d6c94098a9e9`
 * `sekurlsa::pth /user:Administrateur /domain:chocolate.local /ntlm:cc36cf7a8514893efccd332446158b1a /aes256:b7268361386090314acce8d9367e55f55865e7ef8e670fbe4262d6c94098a9e9`
 
 **Remarks:**
 * this command does not work with minidumps (nonsense);
 * it requires elevated privileges (`privilege::debug` or `SYSTEM` account), unlike 'Pass-The-Ticket' which uses one official API ;
-* this new version of 'Pass-The-Hash' replaces `RC4 keys` of Kerberos by the `ntlm` hash (and/or replaces `AES` keys) - it permits to the Kerberos provider to ask `TGT` tickets!
+* this new version of 'Pass-The-Hash' replaces `RC4 keys` of Kerberos by the `ntlm` hash (and/or replaces `AES` keys) - it permits to the Kerberos provider to ask `TGT` tickets! ;
+* `ntlm` hash is **mandatory** on XP/2003/Vista/2008 and before 7/2008r2/8/2012 `kb2871997` (`AES` not available or replaceable) ;
+* `AES` keys can be replaced only on 8.1/2012r2 or 7/2008r2/8/2012 with `kb2871997`, in this case you can avoid `ntlm` hash.
 
 **See also:**
 * Pass-The-Ticket: [kerberos::ptt](module-~-kerberos#ptt)
