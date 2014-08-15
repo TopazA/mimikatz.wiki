@@ -101,6 +101,7 @@ Golden ticket for 'Administrateur @ chocolate.local' successfully submitted for 
 
 **See also:**
 * Pass-The-Hash: [`sekurlsa::pth`](module-~-sekurlsa#pth)
+* [en] http://www.slideshare.net/gentilkiwi/abusing-microsoft-kerberos-sorry-you-guys-dont-get-it
 * [fr] http://blog.gentilkiwi.com/securite/mimikatz/golden-ticket-kerberos
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
@@ -109,15 +110,17 @@ Golden ticket for 'Administrateur @ chocolate.local' successfully submitted for 
 Displays informations about the `TGT` of the current session.
 ```
 mimikatz # kerberos::tgt
-Keberos TGT of current session :
-           Start/End/MaxRenew: 24/04/2014 14:54:56 ; 25/04/2014 00:54:56 ; 01/05/2014 14:54:56
-           Service Name (02) : krbtgt ; CHOCOLATE.LOCAL ; @ CHOCOLATE.LOCAL
-           Target Name  (--) : @ CHOCOLATE.LOCAL
-           Client Name  (01) : Administrateur ; @ CHOCOLATE.LOCAL
-           Flags 40e10000    : name_canonicalize ; pre_authent ; initial ; renewable ; forwardable ;
-           Session Key  (12) : 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-           Ticket  (00 - 12) : [...]
-(NULL session key means allowtgtsessionkey is not set to 1)
+Kerberos TGT of current session :
+           Start/End/MaxRenew: 15/08/2014 01:46:43 ; 15/08/2014 11:46:43 ; 22/08/2014 01:46:43
+           Service Name (02) : krbtgt ; chocolate.local ; @ chocolate.local
+           Target Name  (--) : @ chocolate.local
+           Client Name  (01) : Administrateur ; @ chocolate.local
+           Flags 40e00000    : pre_authent ; initial ; renewable ; forwardable ;
+           Session Key       : 0x00000012 - aes256_hmac
+             0000000000000000000000000000000000000000000000000000000000000000
+           Ticket            : 0x00000012 - aes256_hmac       ; kvno = 0        [...]
+
+        ** Session key is NULL! It means allowtgtsessionkey is not set to 1 **
 ```
 **Remark:** If session key is filled with 00, then  `allowtgtsessionkey` is not enabled - http://support.microsoft.com/kb/308339 - the session key will not be exported for `TGT` with [`kerberos::list /export`](#list) unless you set it, it's not a problem with `TGS`.  
 [`sekurlsa::tickets /export`](module-~-sekurlsa#tickets) works without this key because it reads raw memory.
