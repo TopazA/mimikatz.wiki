@@ -39,8 +39,7 @@ this well-known account.
 * `/groups` - _optional_ - id of groups the user belongs (first is primary group, comma separator) - default is: `513,512,520,518,519` for the well-known Administrator's groups.
 
 ***Key:***  
-All of these keys are from the `krbtgt` account (from `NTDS.DIT`, [`lsadump::lsa /inject`](module-~-lsadump#lsa) or [`lsadump::lsa /patch`](module-~-lsadump#lsa)).  
-You must choose one :
+All of these keys are from the `krbtgt` account (from `NTDS.DIT`, [`lsadump::lsa /inject`](module-~-lsadump#lsa) or [`lsadump::lsa /patch`](module-~-lsadump#lsa)). You must choose one :
 * `/rc4` or `/krbtgt` - the `NTLM` hash
 * `/aes128` - the AES128 key
 * `/aes256` - the AES256 key
@@ -50,8 +49,7 @@ You must choose one :
 * `/ptt` - no output in file, just inject the golden ticket in current session.
 
 ***Lifetime:***  
-By default, the Golden Ticket default lifetime is 10 years, but since BlackHat & Defcon 2014 it can be configured.  
-All offsets are **in minutes**
+By default, the Golden Ticket default lifetime is 10 years, but since BlackHat & Defcon 2014 it can be configured. All offsets are **in minutes**
 * `/startoffset` - _optional_ - the start offset, negative to go in past, positive to have one ticket in future
 * `/endin` - _optional_ - how long the ticket is (from start)
 * `/renewmax` - _optional_ - how long maximum, renewals included, the ticket is (from start)
