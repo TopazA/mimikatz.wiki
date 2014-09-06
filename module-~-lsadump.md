@@ -1,7 +1,7 @@
 > Commands: [sam](#sam), [secrets](#secrets), [cache](#cache), [lsa](#lsa)
 
 ## sam
-This command dumps the Security Account Managers (`SAM`) database. It contains NTLM and sometimes LM hash of users passwords.
+This command dumps the Security Account Managers (`SAM`) database. It contains NTLM, and sometimes LM hash, of users passwords.
 It can work in two modes: online (with `SYSTEM` user or token) or offline (with `SYSTEM` & `SAM` hives or backup)
 
 ### Online
