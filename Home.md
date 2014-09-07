@@ -13,19 +13,8 @@ Its symbol/icon is a **kiwi**, sometimes the **animal**, but mostly the **fruit*
   '#####'                                    with  14 modules * * */
 ```
 ### How can you get it?
-* sources (Visual Studio solution) on [GitHub/mimikatz](../) - see [howto ~ build-mimikatz](howto-~-build-mimikatz)
+* sources (Visual Studio solution) on [GitHub/mimikatz](../) - see [GitHub/mimikatz/README # build](../blob/master/README.md#build)
 * binaries are availables on [GitHub/mimikatz/releases](../releases/latest)
-
-### How can you **check** it?
-Despite some antivirus results, `mimikatz` is not dangerous (not a virus, malware, or other things). You can inspect the code :wink:  
-I sign `mimikatz` binaries with my personnal code-signing certificate, its sha1 digest is `AB9E92B943ED47D915BC26939E24A58303ACAA7E`:
-```
-C:\Users\gentilkiwi>powershell -command get-authenticodesignature c:\security\mimikatz\Win32\mimikatz.exe
-[...]
-SignerCertificate                         Status                                                Path
------------------                         ------                                                ----
-AB9E92B943ED47D915BC26939E24A58303ACAA7E  Valid                                                 mimikatz.exe
-```
 
 ## Basics
 `mimikatz` comes in two flavors: `x64` or `Win32`, depending on your windows version (32/64 bits).  
