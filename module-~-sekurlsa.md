@@ -72,7 +72,7 @@ For this, it starts a process with a fake identity, then replaces fake informati
 **Arguments:**
 * `/user` - the username you want to impersonate, keep in mind that Administrator is not the only name for this well-known account.
 * `/domain` - the fully qualified domain name - without domain or in case of local user/admin, use computer or server name, `workgroup` or whatever.
-* `/ntlm` - _optional_ - the `NTLM` hash of the user's password.
+* `/rc4` or `/ntlm` - _optional_ - the RC4 key / NTLM hash of the user's password.
 * `/aes128` - _optional_ - the AES128 key derived from the user's password and the realm of the domain.
 * `/aes256` - _optional_ - the AES256 key derived from the user's password and the realm of the domain.
 * `/run` - _optional_ - the command line to run - default is: `cmd` to have a shell.
