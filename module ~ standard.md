@@ -1,13 +1,26 @@
 This is the _main_ module of `mimikatz`, it contains quick commands to operate with the tool.  
 For this particular one, no need to prefix command by the module name (but it works too), eg: `exit` is the same as `standard::exit`.
 
-> Commands: [exit](#exit), [cls](#cls), [answer](#answer), [sleep](#sleep), [log](#log), [base64](#base64), [version](#version), [cd](#cd)
+> Commands: [exit](#exit), [cls](#cls), [answer](#answer), [coffe](#coffee), [sleep](#sleep), [log](#log), [base64](#base64), [version](#version), [cd](#cd)
 
 ## exit
 Quits `mimikatz`, after cleaning routines.
 ```
 mimikatz # exit
 Bye!
+```
+
+## coffee
+Because everyone deserves a good coffee.
+```
+mimikatz # coffee
+
+    ( (
+     ) )
+  .______.
+  |      |]
+  \      /
+   `----'
 ```
 
 ## cls
