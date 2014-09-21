@@ -10,19 +10,6 @@ mimikatz # exit
 Bye!
 ```
 
-## coffee
-Because everyone deserves a good coffee.
-```
-mimikatz # coffee
-
-    ( (
-     ) )
-  .______.
-  |      |]
-  \      /
-   `----'
-```
-
 ## cls
 Clears screen, by filling the console window with spaces.
 ```
@@ -35,6 +22,19 @@ Gives the Answer to the Ultimate Question of Life, the Universe, and Everything.
 ```
 mimikatz # answer
 42.
+```
+
+## coffee
+Because everyone deserves a good coffee.
+```
+mimikatz # coffee
+
+    ( (
+     ) )
+  .______.
+  |      |]
+  \      /
+   `----'
 ```
 
 ## sleep
