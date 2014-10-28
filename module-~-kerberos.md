@@ -2,7 +2,7 @@ This module can be used without any privilege. It permits to play with official 
 
 Lots of informations : [fr] http://1drv.ms/1fuEU28
 
-> Commands: [ptt](#ptt), [golden](#golden), [list](#list), [tgt](#tgt), [purge](#purge)
+> Commands: [ptt](#ptt), [golden / silver](#golden--silver), [list](#list), [tgt](#tgt), [purge](#purge)
 
 ## ptt
 > Pass-The-Ticket
