@@ -7,10 +7,11 @@ Lots of informations : [fr] http://1drv.ms/1fuEU28
 ## ptt
 > Pass-The-Ticket
 
-Injects a Kerberos ticket in the current session (`TGT` or `TGS`).
+Injects one, or multiple, Kerberos ticket(s) in the current session (`TGT` or `TGS`).
 
-**Argument:**
-* `filename` - the ticket's filename
+**Arguments:**
+* `filename` - the ticket's filename (can be multiple)
+* `diretory` - a directory path, all `.kirbi` files inside will be injected.
 ```
 mimikatz # kerberos::ptt Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi
 Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for current session
@@ -23,10 +24,10 @@ Ticket 'Administrateur@krbtgt-CHOCOLATE.LOCAL.kirbi' successfully submitted for 
 * [pl] http://zine.net.pl/blogs/mgrzeg/archive/2014/01/20/kerberos-a-lsass.aspx
 * [en] http://rycon.hu/papers/goldenticket.html
 
-## golden
+## golden / silver
 > Willy Wonka's choice
 
-This command create a long duration Kerberos ticket, a `TGT` for 10 years, for any user you want, in groups you want... (eg: the domain administrator :triumph:).
+This command create Kerberos ticket, a `TGT` or a `TGS` with arbitrary data, for any user you want, in groups you want... (eg: the domain administrator :triumph:).
 
 **Arguments:**
 
@@ -39,12 +40,21 @@ this well-known account.
 * `/groups` - _optional_ - id of groups the user belongs (first is primary group, comma separator) - default is: `513,512,520,518,519` for the well-known Administrator's groups.
 
 ***Key:***  
-All of these keys are from the `krbtgt` account (from `NTDS.DIT`, [`lsadump::lsa /inject`](module-~-lsadump#lsa) or [`lsadump::lsa /patch`](module-~-lsadump#lsa)). You must choose one :
+Keys depend of ticket :
+* for a **Golden**, they are from the `krbtgt` account;
+* for a **Silver**, it comes from the "computer account" or "service account".
+
+All of that, from `NTDS.DIT`, [`lsadump::lsa /inject`](module-~-lsadump#lsa) or [`lsadump::lsa /patch`](module-~-lsadump#lsa)).
+You must choose one :
 * `/rc4` or `/krbtgt` - the `NTLM` hash
 * `/aes128` - the AES128 key
 * `/aes256` - the AES256 key
 
-***Target:***  
+***Target & Service for a Silver Ticket:***
+* `/target` - the server/computer name where the service is hosted (ex: `share.server.local`, `sql.server.local:1433`, ...)
+* `/service` - The service name for the ticket (ex: `cifs`, `rpcss`, `http`, `mssql`, ...)
+
+***Target Ticket:***  
 * `/ticket` - _optional_ - filename for output the ticket - default is: `ticket.kirbi`.
 * `/ptt` - no output in file, just inject the golden ticket in current session.
 
